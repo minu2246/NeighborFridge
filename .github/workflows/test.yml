@@ -1,0 +1,21 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # API 단위 테스트(Jest) + 모바일 로직 테스트(node:test). DB·Docker가 필요한 E2E는 로컬에서만 돌린다.
+      - run: npm test
+      - run: npm run build
+      - run: npm run typecheck --workspace @neighbor-fridge/mobile
