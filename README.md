@@ -61,6 +61,42 @@
 
 <br>
 
+## 📱 화면
+
+> 웹 버전(폰 크기 390px)을 **데모 데이터 모드**(로그인 없이 둘러보기)로 찍은 화면입니다. 게시물과 구조 개수는 예시 데이터입니다.
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/images/01_login.png" width="200" alt="로그인"></td>
+    <td align="center"><img src="docs/images/02_home.png" width="200" alt="동네 홈"></td>
+    <td align="center"><img src="docs/images/03_detail.png" width="200" alt="게시물 상세"></td>
+    <td align="center"><img src="docs/images/04_register.png" width="200" alt="게시물 등록"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>① 로그인</b><br>이메일 로그인 · 데모 둘러보기</td>
+    <td align="center"><b>② 동네 홈</b><br>반경·거래 유형 필터, 거리순·D-Day</td>
+    <td align="center"><b>③ 게시물 상세</b><br>소비기한·공공장소 거래 안내</td>
+    <td align="center"><b>④ 등록</b><br>사진·소비기한·거래 방식·무게</td>
+  </tr>
+</table>
+
+<br>
+
+## ✅ 검증
+
+| 항목 | 결과 | 기준 |
+|---|---|---|
+| 단위 테스트 | API 8개 묶음 **37개**, 모바일 **4개** 모두 통과 | 2026-11-29 재실행 (`npm test`) |
+| E2E 시나리오 | 앱의 실제 API 클라이언트로 정식 서버를 호출하는 **15개** 시나리오 통과 (가입·동네·등록·채팅·약속·후기·찜·탈퇴 등) | 2026-10-25 기록 (Docker 필요, 이번에 재실행 안 함) |
+| 포장지 OCR — 실제 사진 4장 | 알레르기 **4/4** 정확(틀린 값 0), 상품명 3/3 찾음(한 글자 오인식은 사용자 확인 단계에서 수정), 중량은 읽을 수 있는 2장만 채움 | PaddleOCR 원본·앱 압축본(JPEG 45%) 모두 |
+| 엔진 비교 | 같은 4장에서 tesseract는 알레르기 "함유" 줄 **0/4** (전처리 조합을 바꿔도 최대 1/4) → PaddleOCR로 교체 | 2026-10-21 |
+| OCR 속도 | 한 장 약 5~6초 (CPU, 대기 메모리 약 413MB) | 로컬 Docker |
+
+> ⚠️ OCR은 사진 4장과 합성 라벨 2장으로만 확인했습니다. 반사·굴곡·조명이 다양한 실제 휴대폰 사진에서의 인식률은 아직 측정하지 않았습니다.
+> 자동으로 채운 값은 항상 사용자가 포장지와 비교해 확인한 뒤 등록합니다.
+
+<br>
+
 ## 🛠 기술 스택
 
 | 영역 | 기술 |
