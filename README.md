@@ -2,7 +2,16 @@
 
 # 🥬 NeighborFridge (이웃냉장고)
 
-[![tests](https://github.com/minu2246/NeighborFridge/actions/workflows/test.yml/badge.svg)](https://github.com/minu2246/NeighborFridge/actions/workflows/test.yml)
+<p align="center">
+[![tests](https://github.com/minu2246/NeighborFridge/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/minu2246/NeighborFridge/actions/workflows/test.yml)
+![Expo](https://img.shields.io/badge/Expo-SDK_57-000020?logo=expo&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-0.86-61DAFB?logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-4169E1?logo=postgresql&logoColor=white)
+![PostGIS](https://img.shields.io/badge/PostGIS-location-5586A4?logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+</p>
+
 
 > 냉장고 속 남는 식재료를 가까운 이웃과 나누는 위치 기반 C2C 나눔·교환 앱
 
