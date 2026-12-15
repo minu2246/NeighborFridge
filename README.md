@@ -26,6 +26,9 @@
 
 ## 🚀 목표
 
+<p align="center"><img src="assets/sharing-flow.svg" alt="이웃 나눔 서비스 흐름 · 개념도" width="100%" /></p>
+
+
 ### 1단계 · MVP
 1. 이메일·소셜 로그인과 GPS 기반 동네 인증
 2. 사진·상품명·소비기한·거래 유형·거래 장소를 담은 게시물 등록
@@ -42,6 +45,9 @@
 <br>
 
 ## ✨ 주요 기능과 진행 현황
+
+<p align="center"><img src="assets/ocr-flow.svg" alt="OCR 자동 작성 흐름 · 개념도" width="100%" /></p>
+
 
 | 기능 | 상태 |
 |---|---|
