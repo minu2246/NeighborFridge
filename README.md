@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/readme-banner.svg" alt="NEIGHBORFRIDGE project banner" width="100%" /></p>
+
 # 🥬 NeighborFridge (이웃냉장고)
 
 [![tests](https://github.com/minu2246/NeighborFridge/actions/workflows/test.yml/badge.svg)](https://github.com/minu2246/NeighborFridge/actions/workflows/test.yml)
