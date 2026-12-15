@@ -3,13 +3,13 @@
 # 🥬 NeighborFridge (이웃냉장고)
 
 <p align="center">
-[![tests](https://github.com/minu2246/NeighborFridge/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/minu2246/NeighborFridge/actions/workflows/test.yml)
-![Expo](https://img.shields.io/badge/Expo-SDK_57-000020?logo=expo&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-0.86-61DAFB?logo=react&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-4169E1?logo=postgresql&logoColor=white)
-![PostGIS](https://img.shields.io/badge/PostGIS-location-5586A4?logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+<a href="https://github.com/minu2246/NeighborFridge/actions/workflows/test.yml"><img src="https://github.com/minu2246/NeighborFridge/actions/workflows/test.yml/badge.svg?branch=main" alt="tests" /></a>
+<img src="https://img.shields.io/badge/Expo-SDK_57-000020?logo=expo&amp;logoColor=white" alt="Expo" />
+<img src="https://img.shields.io/badge/React_Native-0.86-61DAFB?logo=react&amp;logoColor=white" alt="React Native" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&amp;logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/PostgreSQL-17-4169E1?logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/PostGIS-location-5586A4?logo=postgresql&amp;logoColor=white" alt="PostGIS" />
+<img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&amp;logoColor=white" alt="Docker" />
 </p>
 
 
